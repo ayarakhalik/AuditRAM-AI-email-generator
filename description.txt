@@ -1,0 +1,27 @@
+This project is a Python-based browser automation script that automatically logs into your email account, composes an email, and sends it to the required address. The script uses Selenium WebDriver to control a browser and perform all steps without manual clicking.
+
+🚀 How It Works
+
+User runs the script from the command line
+You provide your email ID, password, subject, and message through command-line arguments.
+
+Browser opens automatically
+The script launches Chrome using Selenium.
+
+Login process
+It enters your email and password into the login page and signs in.
+
+Composes the email
+It fills in:
+
+Recipient email
+
+Subject
+
+Body content
+
+Sends the email automatically
+
+Closes the browser
+
+Everything happens step-by-step without any manual intervention.
